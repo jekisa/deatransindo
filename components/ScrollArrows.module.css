@@ -1,0 +1,73 @@
+/* components/ScrollArrows.module.css */
+.scrollArrows {
+  position: fixed;
+  left: 30px;
+  bottom: 100px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  z-index: 998;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.arrowButton {
+  width: 55px;
+  height: 55px;
+  border-radius: var(--radius-lg);
+  background: var(--bg-gradient-1);
+  color: var(--text-white);
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-lg);
+  transition: all var(--transition-base);
+  position: relative;
+  overflow: hidden;
+}
+
+.arrowButton::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.2);
+  opacity: 0;
+  transition: opacity var(--transition-base);
+}
+
+.arrowButton:hover::before {
+  opacity: 1;
+}
+
+.arrowButton:hover {
+  transform: scale(1.15) rotate(5deg);
+  box-shadow: var(--shadow-xl);
+}
+
+.arrowButton:active {
+  transform: scale(0.95) rotate(0deg);
+}
+
+@media (max-width: 768px) {
+  .scrollArrows {
+    right: 20px;
+    bottom: 80px;
+  }
+
+  .arrowButton {
+    width: 45px;
+    height: 45px;
+  }
+}

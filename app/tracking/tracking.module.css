@@ -1,0 +1,122 @@
+/* tracking.module.css */
+.hero {
+  background: linear-gradient(
+      135deg,
+      rgba(0, 77, 80, 0.95) 0%,
+      rgba(0, 188, 212, 0.85) 100%
+    ),
+    url('https://images.unsplash.com/photo-1578575437130-527eed3abbec?w=1200&h=400&fit=crop')
+      center/cover no-repeat;
+  padding: 120px 0 80px;
+  text-align: center;
+  color: var(--text-white);
+  position: relative;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.1), transparent);
+  border-radius: 50%;
+}
+
+.heroTitle {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  position: relative;
+}
+
+.heroSubtitle {
+  font-size: 1.3rem;
+  opacity: 0.95;
+  max-width: 600px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.trackingSection {
+  padding: 80px 0;
+  background: var(--bg-light);
+}
+
+.infoBox {
+  background: linear-gradient(
+    135deg,
+    rgba(0, 188, 212, 0.05) 0%,
+    rgba(0, 77, 80, 0.05) 100%
+  );
+  border: 2px solid rgba(0, 188, 212, 0.2);
+  border-radius: 12px;
+  padding: 2rem;
+  margin-top: 3rem;
+}
+
+.infoBox h3 {
+  font-size: 1.5rem;
+  color: var(--secondary-color);
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.infoBox p {
+  color: var(--text-dark);
+  line-height: 1.8;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+}
+
+.infoBox ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 1.5rem;
+}
+
+.infoBox li {
+  padding: 0.75rem 0;
+  padding-left: 2rem;
+  color: var(--text-dark);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  position: relative;
+}
+
+.infoBox li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: var(--primary-color);
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+.infoBox strong {
+  color: var(--secondary-color);
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 100px 0 60px;
+  }
+
+  .heroTitle {
+    font-size: 2rem;
+  }
+
+  .heroSubtitle {
+    font-size: 1.1rem;
+  }
+
+  .trackingSection {
+    padding: 60px 0;
+  }
+
+  .infoBox {
+    padding: 1.5rem;
+  }
+}

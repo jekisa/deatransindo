@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://deatransgroup.com/
+
+# Sitemaps
+Sitemap: https://deatransgroup.com/sitemap.xml

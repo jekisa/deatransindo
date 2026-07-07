@@ -1,0 +1,178 @@
+/* app/globals.css */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  overflow-x: hidden;
+}
+
+:root {
+  /* New professional cyan/teal color palette */
+  --primary-color: #00BCD4;      /* Bright Cyan - Primary brand color */
+  --secondary-color: #004D50;    /* Deep Teal - Professional accent */
+  --accent-color: #00E5D1;       /* Turquoise - Call-to-action */
+  --success-color: #00D4BF;      /* Turquoise Green - Success states */
+  --highlight-color: #8FA9B0;    /* Blue-Gray - Highlights */
+  --light-accent: #B8E8ED;       /* Light Cyan - Soft accents */
+
+  /* Text colors */
+  --text-dark: #1a1a1a;
+  --text-light: #666666;
+  --text-white: #ffffff;
+
+  /* Background colors */
+  --bg-light: #f0fcfd;
+  --bg-white: #ffffff;
+  --bg-gradient-1: linear-gradient(135deg, #00BCD4 0%, #00E5D1 100%);
+  --bg-gradient-2: linear-gradient(135deg, #004D50 0%, #00BCD4 100%);
+  --bg-gradient-3: linear-gradient(135deg, #00E5D1 0%, #8FA9B0 100%);
+  --bg-gradient-hero: linear-gradient(135deg, #004D50 0%, #00BCD4 50%, #00E5D1 100%);
+  --bg-gradient-rainbow: linear-gradient(90deg, #B8E8ED, #00BCD4, #00E5D1, #004D50, #8FA9B0);
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(0, 188, 212, 0.08);
+  --shadow-md: 0 4px 16px rgba(0, 188, 212, 0.12);
+  --shadow-lg: 0 10px 40px rgba(0, 188, 212, 0.15);
+  --shadow-xl: 0 20px 60px rgba(0, 188, 212, 0.2);
+
+  /* Border radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+  --transition-base: 0.3s ease;
+  --transition-slow: 0.5s ease;
+}
+
+body {
+  font-family: 'Poppins', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+  line-height: 1.6;
+  color: var(--text-dark);
+  background-color: var(--bg-white);
+  overflow-x: hidden;
+}
+
+main {
+  min-height: calc(100vh - 80px);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+  font-family: inherit;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.section {
+  padding: 80px 0;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  color: var(--secondary-color);
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.section-subtitle {
+  font-size: 1.1rem;
+  color: var(--text-light);
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 3rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 32px;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  font-size: 1rem;
+  transition: all var(--transition-base);
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.btn::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.2);
+  transition: width var(--transition-base);
+  z-index: -1;
+}
+
+.btn:hover::before {
+  width: 100%;
+}
+
+.btn-primary {
+  background: var(--bg-gradient-1);
+  color: var(--text-white);
+  box-shadow: var(--shadow-md);
+}
+
+.btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-lg);
+}
+
+.btn-secondary {
+  background: var(--bg-gradient-2);
+  color: var(--text-white);
+  box-shadow: var(--shadow-md);
+}
+
+.btn-secondary:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-lg);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--primary-color);
+  border: 2px solid var(--primary-color);
+}
+
+.btn-outline:hover {
+  background: var(--primary-color);
+  color: var(--text-white);
+  transform: translateY(-3px);
+}
+
+@media (max-width: 768px) {
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .section {
+    padding: 50px 0;
+  }
+}
